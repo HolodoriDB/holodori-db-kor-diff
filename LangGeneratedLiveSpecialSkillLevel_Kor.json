@@ -714,6 +714,34 @@
         }
     },
     {
+        "id": "la-generated-live_special_skill-card-00030-5-uniq-0125-00.1-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00030-5-uniq-0125-00.1-description",
+            "text": "11초 동안 스코어 서포트 효과 110% 스킬 발동률이 35% UP"
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-00030-5-uniq-0125-00.2-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00030-5-uniq-0125-00.2-description",
+            "text": "11초 동안 스코어 서포트 효과 [highlight]130[/highlight]% 스킬 발동률이 [highlight]45[/highlight]% UP"
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-00037-5-uniq-0124-00.1-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00037-5-uniq-0124-00.1-description",
+            "text": "14초 동안 스코어 서포트 효과 95% "
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-00037-5-uniq-0124-00.2-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00037-5-uniq-0124-00.2-description",
+            "text": "14초 동안 스코어 서포트 효과 [highlight]115[/highlight]% "
+        }
+    },
+    {
         "id": "la-generated-live_special_skill-card-00036-5-uniq-0029-00.2-description",
         "data": {
             "id": "la-generated-live_special_skill-card-00036-5-uniq-0029-00.2-description",
