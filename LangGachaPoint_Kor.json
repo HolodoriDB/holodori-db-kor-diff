@@ -21,6 +21,13 @@
         }
     },
     {
+        "id": "la-gacha_point-member-261226",
+        "data": {
+            "id": "la-gacha_point-member-261226",
+            "text": "CM 방영 기념! 선택 가능! ★5 멤버 뽑기 Pt"
+        }
+    },
+    {
         "id": "la-gacha_point-pickup-260728",
         "data": {
             "id": "la-gacha_point-pickup-260728",
@@ -123,6 +130,13 @@
         "data": {
             "id": "la-gacha_point-pickup-261216",
             "text": "빛나는☆Illuminated Holiday 뽑기 Pt"
+        }
+    },
+    {
+        "id": "la-gacha_point-pickup-261226",
+        "data": {
+            "id": "la-gacha_point-pickup-261226",
+            "text": "노래하고 춤추는♪ Dreaming Idol 뽑기 Pt"
         }
     }
 ]
